@@ -37,6 +37,9 @@ jobs:
           java-version: 17
           cache: maven
 
+      - name: Build base image
+        run: docker build --pull -t bookseries-base docker/base
+
       # Image name and "latest" tag are configured in the jib-maven-plugin section of pom.xml
       - name: Build and push image
         run: >

@@ -114,7 +114,8 @@
                 <version>3.4.2</version>
                 <configuration>
                     <from>
-                        <image>azul/zulu-openjdk:17-jre-headless</image>
+                        <!-- Zulu 17 JRE plus curl. Build it first: docker build -t bookseries-base docker/base -->
+                        <image>docker://bookseries-base</image>
                     </from>
                     <to>
                         <image>ghcr.io/simonstratmann/bookseries</image>
